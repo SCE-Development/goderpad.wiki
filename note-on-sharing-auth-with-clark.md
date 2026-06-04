@@ -4,7 +4,7 @@ Here's how it works:
 
 1.  **Clark's Cookie Setup (Completed Change):**
     *   Clark is now configured to store session information in secure, `HttpOnly` cookies.
-    *   Crucially, these cookies must have their `Domain` attribute set to a common parent domain that encompasses both Clark and goderpad (e.g., if Clark is `sce.sjsu.edu` and App 2 is `sce.sjsu.edu/interview/`, the cookie domain should be `sce.sjsu.edu`). 
+    *   Crucially, these cookies must have their `Domain` attribute set to a common parent domain that encompasses both Clark and goderpad (e.g., if Clark is `sce.sjsu.edu` and goderpad is `sce.sjsu.edu/interview/`, the cookie domain should be `sce.sjsu.edu`). 
 
 2.  **goderpad's Role (Requires Changes in goderpad):**
     *   **Direct Access to goderpad:** When a user accesses `sce.sjsu.edu/interview` directly, goderpad's backend will receive all cookies set for `sce.sjsu.edu`.
